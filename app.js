@@ -1,0 +1,3 @@
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('submitForm').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);document.getElementById('formMsg').textContent='Demo only: "'+d.get('title')+'" is shown as a sample submission. A live database is needed to send it to the admin.';this.reset();});
+function demoAction(action){document.getElementById('adminMsg').textContent='Demo action: sample submission marked '+action+'. This does not publish or delete real content.';}
